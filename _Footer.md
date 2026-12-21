@@ -1,0 +1,1 @@
+**[Весело (veselo.ai)](https://veselo.ai)** · [API Docs](https://veselo.ai/docs) · [205 моделей](https://veselo.ai/models) · [MCP (`ai.veselo/mcp`)](https://veselo.ai/docs/mcp) · [83 инструмента](https://veselo.ai/instrumenty) · [Репозиторий с примерами и CLI](https://github.com/KOLAYDER69/veselo-ai)
